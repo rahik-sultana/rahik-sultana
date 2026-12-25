@@ -8,12 +8,30 @@
 
 ---
 
-### 🚀 About Me
-- 🎓 Pursuing **B.Sc. in CSE** at **Bangladesh University of Business and Technology (BUBT)**
-- 📱 Currently building **SpendSnap** (Expense Tracker in Kotlin & Jetpack Compose) & **EduTrack**
-- 🎨 Passionate about **minimalist UI design**, glassmorphism, and dark/light theme systems
-- 🤝 Open to collaborating on Android & Web projects
+<!-- Animated Gradient Header (Fixed & Reliable) -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6366F1,100:A78BFA&height=200&section=header&text=Rahik%20Sultana&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20at%20BUBT%20%7C%20Android%20%26%20Web%20Developer&descAlignY=58&descAlign=50&descSize=18" alt="Rahik Sultana Header" />
+</p>
 
+<!-- Smooth Typing Animation (Matching Stats Colors) -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+modern+Android+apps+with+Kotlin+%26+Compose;Exploring+Firebase%2C+Python+%26+Web+Development;Minimalist+UI+%26+Glassmorphic+Design+Enthusiast" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Quick Action Badges (Capsule Style) -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rahik-sultana&label=Profile%20Views&color=6366F1&style=flat-square" alt="Profile Views" />
+  &nbsp;
+  <a href="https://github.com/rahik-sultana?tab=followers">
+    <img src="https://img.shields.io/github/followers/rahik-sultana?label=Followers&color=38BDF8&style=flat-square&logo=github" alt="Followers" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/rahik-sultana?tab=repositories">
+    <img src="https://img.shields.io/badge/BUBT-CSE-A78BFA?style=flat-square" alt="BUBT CSE" />
+  </a>
+</p>
 ---
 
 ### 🛠️ Tech Stack
