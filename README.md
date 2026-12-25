@@ -39,17 +39,18 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Analytics
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rahik-sultana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahik-sultana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahik-sultana&show_icons=true&include_all_commits=true&count_private=true&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B&border_color=6366F1&border_radius=12" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahik-sultana&layout=compact&langs_count=6&title_color=A78BFA&text_color=E2E8F0&bg_color=45,0F172A,1E1B4B&border_color=6366F1&border_radius=12" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rahik-sultana&theme=tokyonight&hide_border=true&background=0D1117" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=rahik-sultana&background=0F172A&border=6366F1&border_radius=12&stroke=38BDF8&ring=A78BFA&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=A78BFA&sideLabels=38BDF8&dates=94A3B8" />
 </p>
 
----
-
-<!-- Animated Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+<!-- Contribution Activity Graph -->
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rahik-sultana&bg_color=0F172A&color=A78BFA&line=38BDF8&point=F8FAFC&area=true&area_color=6366F1&hide_border=false&border_color=6366F1" />
+</p>
